@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>ЛР №4</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <main class="page">
+            <section class="hero card">
+                <div>
+                    <p class="eyebrow">Лабораторна робота №4</p>
+                    <h1>Розв’язання задачі лінійного програмування М-методом</h1>
+                </div>
+                <button id="loadVariant" class="primary">Завантажити варіант №6 з ЛР №1</button>
+            </section>
+
+            <section class="card">
+                <h2>1. Параметри задачі</h2>
+                <div class="grid settings">
+                    <label>
+                        Тип задачі
+                        <select id="objectiveType">
+                            <option value="max">max</option>
+                            <option value="min">min</option>
+                        </select>
+                    </label>
+                    <label>
+                        Кількість змінних
+                        <input id="varCount" type="number" min="1" max="10" value="2" />
+                    </label>
+                    <label>
+                        Кількість обмежень
+                        <input id="constraintCount" type="number" min="1" max="10" value="3" />
+                    </label>
+                </div>
+                <div class="actions">
+                    <button id="buildTable">Створити таблицю</button>
+                    <button id="solveTask" class="primary">Розв’язати</button>
+                    <button id="clearResults" class="secondary">Очистити результат</button>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>2. Введення коефіцієнтів</h2>
+                <div id="inputArea"></div>
+            </section>
+
+            <section class="card">
+                <h2>3. Результати розрахунку</h2>
+                <div id="resultArea" class="results muted">Дані ще не розраховано.</div>
+            </section>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>
